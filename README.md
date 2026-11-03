@@ -1,9 +1,3 @@
-## Software & AI Development Process for Business
-
-Problem → Process → Development → Result → Improved Result
-
----
-
 ## Tech Stack
 
 [![LeetCode](https://img.shields.io/badge/LeetCode-black?style=for-the-badge&logo=leetcode)](https://leetcode.com/u/wayphantomme/)
