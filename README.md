@@ -1,10 +1,8 @@
 # Wayan Phantom Megaditha
 
-AI Automation Consultant and developer based in Bali, working remotely with founders and business owners. I build AI automation workflows with n8n, Zapier, Make, Gemini, Claude, and Next.js to help businesses save time and scale operations.
+AI Automation Consultant and developer based in Bali, working remotely with founders and business owners. I build AI automation with n8n, Zapier, Make, Gemini, Claude, and Next.js.
 
 ## What I Build
-
-I specialize in practical AI automation that solves real business problems:
 
 - **Lead scoring and routing** – Automatically qualify and route leads to the right team
 - **Meeting notes to follow-up tasks** – Turn meeting transcripts into actionable tasks
@@ -16,7 +14,7 @@ I'm an [n8n Verified Creator](https://n8n.io/creators/wayphantomme) with workflo
 
 - [LinkedIn](https://www.linkedin.com/in/wayphantomme/)
 - [Website](https://wayanphantom.vercel.app/)
-- [X/Twitter](https://x.com/wayphantomme/)
+- [X](https://x.com/wayphantomme/)
 - [n8n Creator Profile](https://n8n.io/creators/wayphantomme)
 
 ## Tech Stack
