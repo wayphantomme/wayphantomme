@@ -10,13 +10,6 @@ AI Automation Consultant and developer based in Bali, working remotely with foun
 
 I'm an [n8n Verified Creator](https://n8n.io/creators/wayphantomme) with workflows published in the official n8n template library.
 
-## Connect
-
-- [LinkedIn](https://www.linkedin.com/in/wayphantomme/)
-- [Website](https://wayanphantom.vercel.app/)
-- [X](https://x.com/wayphantomme/)
-- [n8n Creator Profile](https://n8n.io/creators/wayphantomme)
-
 ## Tech Stack
 
 ### Automation
